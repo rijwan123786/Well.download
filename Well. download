@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>APK डाउनलोड वेबसाइट</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #4CAF50;
+      padding: 20px;
+      color: Red;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .apk-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .apk-card {
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      padding: 20px;
+      width: 260px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s;
+    }
+    .apk-card:hover {
+      transform: scale(1.05);
+    }
+    .apk-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .apk-desc {
+      font-size: 14px;
+      color: #555;
+      flex-grow: 1;
+    }
+    .download-btn {
+      margin-top: 15px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      display: block;
+    }
+    .download-btn:hover {
+      background-color: #45a049;
+    }
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      .apk-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  APK डाउनलोड वेबसाइट
+</header>
+
+<main>
+  <div class="apk-list">
+    
+    <div class="apk-card">
+      <div class="apk-title">Game 1 - yono rummy</div>
+      <div class="apk-desc">Play with Shad & x azzu ।</div>
+      <a href="https://yonorummygg.com/?code=VIPKZE5K2LZ&t=1753368161 class="download-btn" download>डाउनलोड करें</a>
+    </div>
+
+    <div class="apk-card">
+      <div class="apk-title">Game 2 - Jaiho arcade</div>
+      <div class="apk-desc"> Play with Babupurya।</div>
+      <a href="https://www.jaihoarcade38.com/?code=AZDDQ22LZGS&t=1750263642 class="download-btn" download>डाउनलोड करें</a>
+    </div>
+
+    <div class="apk-card">
+      <div class="apk-title">Game 3 -  Ind Slots</div>
+      <div class="apk-desc">Bonus 100+।</div>
+      <a href="https://indslots4.com/?code=T2QDSW1ZSAW&t=1746586860 class="download-btn" download>डाउनलोड करें</a>
+    </div>
+
+  </div><footer>
+  © 2025 APK डाउनलोड वेबसाइट. सभी अधिकार सुरक्षित. <br />
+  Follow me on 
+  <a href="https://www.instagram.com/i_am_rijju_2009?igsh=ajcxZjJjanA5aDl2 target="_blank" style="color:#E4405F; text-decoration:none; font-weight:bold;">
+    Instagram
+  </a><footer>
+  
+  <a href="https://instagram.com/your_instagram_username" target="_blank" style="text-decoration:none;">
+    <img src="https://cdn-icons-png.flaticon.com/24/174/174855.png" alt="Instagram" style="vertical-align:middle; width:24px; height:24px;" />
+    &nbsp;Follow me on Instagram
+  </a>
+</footer>
+</footer>
+</main>
+
+</body>
+</html><footer style="text-align:center; color:#777; padding:20px; font-size:14px;">
+ <br />
+  <a href="https://www.instagram.com/i_am_rijju_2009?igsh=ajcxZjJjanA5aDl2 target="_blank" style="color:#E4405F; text-decoration:none; font-weight:bold;">
+    Instagram पर फॉलो करें
+  </a>
+</footer>
